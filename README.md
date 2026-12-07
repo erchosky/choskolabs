@@ -13,6 +13,10 @@ La versión 0.1 incluye Web Wargame, un tutorial, cinco niveles y un reto de com
 
 ---
 
+## Por dónde empezaría
+
+Yo abriría primero el tutorial y, al cerrar un caso, leería la explicación de la corrección. La parte que más me interesa es poder señalar qué validación debería estar en el servidor y entender qué cambiaría para la persona que usa la aplicación.
+
 ## Cómo funciona
 
 Se juega directamente en el navegador. Abres el laboratorio, investigas y pruebas; no tienes que instalar Kali, máquinas virtuales, Docker ni herramientas externas. Al terminar el reto, el **post-lab** te explica lo que acabas de hacer para que puedas reconocerlo en otro sitio.
