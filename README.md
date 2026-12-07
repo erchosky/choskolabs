@@ -1,5 +1,10 @@
 # ChoskoLabs
 
+La idea de este proyecto es aprender ciberseguridad haciendo cosas, no viendo 40 vídeos seguidos y luego no saber por dónde empezar. He montado unos labs que puedes jugar directamente desde el navegador, sin tener que instalar Kali, Docker ni una máquina virtual.
+
+Vas investigando, buscando la flag y probando cosas en aplicaciones ficticias. Lo que más me interesa es lo que pasa después del reto: que te explique qué has hecho, por qué funcionó y cómo se podría arreglar. De momento está el primer bloque de retos web.
+
+
 Laboratorios de ciberseguridad que se juegan desde el navegador. Cada reto combina investigación, captura de una flag y explicación de lo ocurrido.
 
 La versión 0.1 incluye Web Wargame, un tutorial, cinco niveles y un reto de comprobación. El objetivo es comprender el fallo y su corrección después de resolverlo.
