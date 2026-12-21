@@ -64,9 +64,7 @@ docs/                Documentación (empieza por VISION.md)
 Para retomar esto sin tener que adivinar qué se hizo la última vez, el contexto está en `docs/`. Empieza por estos archivos:
 
 1. [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md) — qué es ChoskoLabs en ~5 minutos.
-2. [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md) — qué existe ahora mismo.
-3. [`docs/SESSION_HANDOFF.md`](docs/SESSION_HANDOFF.md) — dónde terminó la última sesión.
-4. [`docs/DECISIONS.md`](docs/DECISIONS.md) — decisiones importantes y su motivo.
+2. [`docs/DECISIONS.md`](docs/DECISIONS.md) — decisiones importantes y su motivo.
 
 Y según el área en la que trabajes:
 
@@ -76,7 +74,7 @@ Y según el área en la que trabajes:
 - [`docs/CONTENT_GUIDE.md`](docs/CONTENT_GUIDE.md) — cómo escribir el contenido.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — arquitectura real (y la futura).
 - [`docs/SECURITY.md`](docs/SECURITY.md) — modelo de seguridad del portal.
-- [`docs/ROADMAP.md`](docs/ROADMAP.md) y [`docs/AUDIT_HANDOFF.md`](docs/AUDIT_HANDOFF.md).
+- [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 El orden de autoridad si algo se contradice: **código > docs > tests > decisiones > handoff >
 conversaciones**. `AGENTS.md` define el protocolo para agentes nuevos.

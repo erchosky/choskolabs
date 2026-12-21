@@ -85,8 +85,7 @@ Orden de autoridad cuando algo se contradiga:
 2. Documentación actual del repositorio.
 3. Tests.
 4. Decisiones registradas ([`DECISIONS.md`](DECISIONS.md)).
-5. Handoff de la última sesión ([`SESSION_HANDOFF.md`](SESSION_HANDOFF.md)).
-6. Conversaciones externas.
+5. Conversaciones externas.
 
 Si una conversación antigua contradice el estado actual, **gana el proyecto actual**. Nunca
 implementar algo solo porque "se habló alguna vez".
@@ -100,7 +99,6 @@ no afecten al producto no pertenecen al repositorio.
 
 ## Enlaces
 
-- Estado actual → [`CURRENT_STATE.md`](CURRENT_STATE.md)
 - Arquitectura → [`ARCHITECTURE.md`](ARCHITECTURE.md)
 - Curriculum → [`CURRICULUM.md`](CURRICULUM.md)
 - Seguridad → [`SECURITY.md`](SECURITY.md)
@@ -108,5 +106,3 @@ no afecten al producto no pertenecen al repositorio.
 - Estándar de un lab → [`LAB_STANDARD.md`](LAB_STANDARD.md)
 - Guía de contenido → [`CONTENT_GUIDE.md`](CONTENT_GUIDE.md)
 - Decisiones → [`DECISIONS.md`](DECISIONS.md)
-- Handoff → [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md)
-- Auditoría → [`AUDIT_HANDOFF.md`](AUDIT_HANDOFF.md)

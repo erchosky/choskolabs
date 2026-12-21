@@ -4,14 +4,14 @@ Guía para Claude en futuras sesiones sobre ChoskoLabs.
 
 ## Antes de trabajar
 No asumas que recuerdas el proyecto: el repositorio es su propia memoria. Lee, en orden,
-`docs/PROJECT_CONTEXT.md`, `docs/CURRENT_STATE.md`, `docs/SESSION_HANDOFF.md` y `docs/VISION.md`;
+`docs/PROJECT_CONTEXT.md` y `docs/VISION.md`;
 luego `CURRICULUM.md`, `LAB_STANDARD.md`, `CONTENT_GUIDE.md`, `ARCHITECTURE.md`, `SECURITY.md` según
 el área. Consulta `docs/DECISIONS.md` antes de revertir una decisión importante. El protocolo
 completo y los comandos están en `AGENTS.md`. Orden de autoridad: **código > docs > tests >
 decisiones > handoff > conversaciones**.
 
 ## Al terminar una sesión importante
-Actualiza `docs/CURRENT_STATE.md` y `docs/SESSION_HANDOFF.md`; registra decisiones importantes en
+Registra decisiones importantes en
 `docs/DECISIONS.md` y corrige cualquier doc que haya dejado de ser cierto (no dejes documentación
 contradictoria).
 

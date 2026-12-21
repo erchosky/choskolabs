@@ -17,9 +17,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Protocolo antes de modificar ChoskoLabs
 1. Lee `docs/PROJECT_CONTEXT.md` (qué es y por qué; ~5 min).
-2. Lee `docs/CURRENT_STATE.md` (qué existe ahora mismo).
-3. Lee `docs/SESSION_HANDOFF.md` (dónde terminó la última sesión).
-4. Lee `docs/VISION.md`.
+2. Lee `docs/VISION.md`.
 5. Lee `docs/CURRICULUM.md` cuando el cambio afecte al contenido educativo.
 6. Lee `docs/LAB_STANDARD.md` cuando el cambio afecte a labs.
 7. Lee `docs/ARCHITECTURE.md` cuando el cambio afecte a código/infraestructura.
@@ -27,13 +25,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 9. Consulta `docs/DECISIONS.md` antes de revertir una decisión importante.
 
 Después: **inspecciona el código real.** La documentación orienta; el código confirma. Orden de
-autoridad si algo se contradice: código > docs > tests > `DECISIONS.md` > `SESSION_HANDOFF.md` >
+autoridad si algo se contradice: código > docs > tests > `DECISIONS.md` >
 conversaciones. Si una conversación antigua contradice el proyecto actual, **gana el proyecto**.
 
-Para una auditoría, empieza por `docs/AUDIT_HANDOFF.md`.
-
 ## Al terminar una sesión importante
-Actualiza `docs/CURRENT_STATE.md` y `docs/SESSION_HANDOFF.md`. Si cambió una decisión importante,
+Si cambió una decisión importante,
 regístrala en `docs/DECISIONS.md` y corrige la documentación afectada (no dejes docs contradictorios;
 una doc incorrecta es peor que ninguna). No conviertas una idea conversada en requisito sin más:
 distingue CORE / CURRENT / PLANNED / EXPERIMENTAL / FUTURE.
