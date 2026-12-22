@@ -40,32 +40,3 @@ export function LabFrame({
   );
 }
 
-export function BrandButton({
-  children,
-  href,
-  type,
-  name,
-  value,
-}: {
-  children: ReactNode;
-  href?: string;
-  type?: "submit" | "button";
-  name?: string;
-  value?: string;
-}) {
-  const cls =
-    "inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-white transition-opacity hover:opacity-90";
-  const style = { background: "var(--brand)" } as const;
-  if (href) {
-    return (
-      <Link href={href} className={cls} style={style}>
-        {children}
-      </Link>
-    );
-  }
-  return (
-    <button type={type ?? "button"} name={name} value={value} className={cls} style={style}>
-      {children}
-    </button>
-  );
-}

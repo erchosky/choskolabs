@@ -71,6 +71,3 @@ export function getNextLab(lab: LabDefinition): LabDefinition | null {
   return LABS[index + 1];
 }
 
-export function totalLabs(): number {
-  return LABS.length;
-}

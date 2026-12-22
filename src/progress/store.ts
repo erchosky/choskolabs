@@ -73,13 +73,6 @@ export function resetProgress() {
   emit();
 }
 
-/** Sobrescribe el progreso completo (herramientas de desarrollo). */
-export function replaceProgress(state: ProgressState) {
-  snapshot = state;
-  getRepository().save(state);
-  emit();
-}
-
 export interface UseProgress {
   progress: ProgressState;
   /** false durante el render de servidor y la hidratación: evita parpadeos de estado. */
