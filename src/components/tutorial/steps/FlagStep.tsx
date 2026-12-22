@@ -21,9 +21,9 @@ export function FlagStep({ onComplete, done }: { onComplete: () => void; done: b
           if (/^flag\{[^{}\s]+\}$/.test(e.target.value.trim())) onComplete();
         }}
         placeholder="flag{...}"
-        className="mt-3 w-full rounded-lg border border-ink-600 bg-ink-950 px-3 py-2.5 font-mono text-sm text-ink-50 placeholder:text-ink-500 focus:border-accent focus:outline-none"
+        className="mt-3 w-full rounded-lg border border-ink-600 bg-ink-950 px-3 py-2.5 font-mono text-sm text-ink-50 placeholder:text-ink-400 focus:border-accent focus:outline-none"
       />
-      <p className={`mt-2 text-xs ${looksLikeFlag || done ? "text-ok" : "text-ink-500"}`}>
+      <p className={`mt-2 text-xs ${looksLikeFlag || done ? "text-ok" : "text-ink-400"}`}>
         {looksLikeFlag || done
           ? "Eso es una flag: empieza por flag{ y termina en }. En los niveles reales estará escondida."
           : "Escribe algo con el formato flag{...}."}

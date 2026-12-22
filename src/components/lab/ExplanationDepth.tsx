@@ -41,7 +41,7 @@ export function ExplanationDepth({ simple, technical, deep }: { simple: Rich; te
           );
         })}
       </div>
-      <p className="mt-2 text-xs text-ink-500">{TABS.find((t) => t.id === active)?.hint}</p>
+      <p className="mt-2 text-xs text-ink-400">{TABS.find((t) => t.id === active)?.hint}</p>
       <div className="mt-4 animate-rise" role="tabpanel">
         <Prose content={content} />
       </div>

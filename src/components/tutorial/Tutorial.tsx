@@ -111,7 +111,7 @@ export function Tutorial({ lab, nextLab }: { lab: LabDefinition; nextLab: LabDef
             setStepDone(false);
             update((s) => ({ ...s, levels: { ...s.levels, [lab.id]: { ...getLevel(s, lab.id), completedAt: undefined } } }));
           }}
-          className="mt-6 text-xs text-ink-500 underline hover:text-ink-300"
+          className="mt-6 text-xs text-ink-400 underline hover:text-ink-300"
         >
           Repasar el tutorial de nuevo
         </button>
@@ -126,7 +126,7 @@ export function Tutorial({ lab, nextLab }: { lab: LabDefinition; nextLab: LabDef
         <button
           type="button"
           onClick={() => update((s) => markSkipped(s, lab.id))}
-          className="text-xs text-ink-500 underline hover:text-ink-300"
+          className="text-xs text-ink-400 underline hover:text-ink-300"
         >
           Saltar tutorial
         </button>
@@ -140,7 +140,7 @@ export function Tutorial({ lab, nextLab }: { lab: LabDefinition; nextLab: LabDef
           />
         ))}
       </div>
-      <p className="mt-2 text-xs text-ink-500">
+      <p className="mt-2 text-xs text-ink-400">
         Paso {index + 1} de {steps.length}
       </p>
 

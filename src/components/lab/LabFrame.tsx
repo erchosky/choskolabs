@@ -20,8 +20,8 @@ export function LabFrame({
   nav?: ReactNode;
 }) {
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-800" style={{ ["--brand" as string]: accent }}>
-      <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] text-slate-300">
+    <div className="min-h-screen bg-slate-100 text-slate-800" style={{ ["--brand" as string]: `color-mix(in srgb, ${accent} 78%, black)` }}>
+      <div className="bg-slate-900 px-4 py-1.5 text-center text-xs text-slate-300">
         Entorno de laboratorio ChoskoLabs · datos ficticios ·{" "}
         <Link href={backHref} className="underline hover:text-white">
           volver al nivel

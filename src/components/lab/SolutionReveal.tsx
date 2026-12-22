@@ -29,7 +29,7 @@ export function SolutionReveal({
       >
         <summary className="cursor-pointer list-none px-4 py-3 text-sm text-ink-300 hover:text-ink-100">
           <span className="font-medium">Ver solución completa</span>
-          <span className="ml-2 text-ink-500">— último recurso, sin penalización</span>
+          <span className="ml-2 text-ink-400">— último recurso, sin penalización</span>
         </summary>
       </details>
     );

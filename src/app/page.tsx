@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { buttonClass } from "@/components/ui/button";
 import { Badge } from "@/components/ui/Badge";
+import { HomeIndex } from "@/components/portal/HomeIndex";
 import { ContinueButton } from "@/components/portal/ContinueButton";
 
 const STEPS = [
@@ -23,9 +24,10 @@ export default function Home() {
           aria-hidden="true"
           style={{ background: "radial-gradient(60% 60% at 50% 0%, #f4b5470f, transparent 70%)" }}
         />
-        <div className="relative mx-auto max-w-5xl px-4 py-20 sm:py-28">
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 lg:grid-cols-[1fr_22rem] lg:py-24">
+          <div>
           <Badge tone="accent">Web Wargame · v0.1</Badge>
-          <h1 className="mt-5 text-balance text-4xl font-bold tracking-tight text-ink-50 sm:text-6xl">
+          <h1 className="mt-5 text-balance text-4xl font-bold tracking-tight text-ink-50 sm:text-6xl lg:text-[4.25rem] lg:leading-[1.05]">
             Aprende ciberseguridad <span className="text-accent">haciendo</span>.
           </h1>
           <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-ink-200">
@@ -45,10 +47,12 @@ export default function Home() {
             Se juega directamente en el navegador. No necesitas instalar Kali, máquinas virtuales, Docker ni
             herramientas: solo tu navegador y curiosidad. <span className="text-ink-300">Click and hack.</span>
           </p>
+          </div>
+          <HomeIndex />
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-16">
         <div className="max-w-3xl">
           <h2 className="text-2xl font-semibold text-ink-50">No enseñamos a conseguir flags.</h2>
           <p className="mt-2 text-lg text-ink-300">Enseñamos a entender por qué se pueden conseguir.</p>
@@ -61,7 +65,7 @@ export default function Home() {
       </section>
 
       <section className="border-y border-ink-700/60 bg-ink-850/50">
-        <div className="mx-auto max-w-5xl px-4 py-16">
+        <div className="mx-auto max-w-6xl px-4 py-16">
           <h2 className="text-2xl font-semibold text-ink-50">Cómo funciona</h2>
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {STEPS.map((step) => (
@@ -75,7 +79,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-16">
+      <section className="mx-auto max-w-6xl px-4 py-16">
         <h2 className="text-2xl font-semibold text-ink-50">Categorías</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <Link
@@ -84,7 +88,7 @@ export default function Home() {
           >
             <div className="flex items-center justify-between">
               <Badge tone="accent">Disponible</Badge>
-              <span className="text-ink-500 transition-transform group-hover:translate-x-1">→</span>
+              <span className="text-ink-400 transition-transform group-hover:translate-x-1">→</span>
             </div>
             <h3 className="mt-4 text-xl font-semibold text-ink-50">Web Wargame</h3>
             <p className="mt-2 text-sm leading-relaxed text-ink-300">

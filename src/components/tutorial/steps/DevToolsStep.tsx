@@ -34,12 +34,12 @@ export function DevToolsStep({ onComplete, done }: { onComplete: () => void; don
         {tab === "elements" ? (
           <pre className="text-ink-300">{`<div class="pedido">
   <span>Pedido #1842</span>
-  `}<span className="text-ink-500">{`<!-- oculto para el cliente -->`}</span>{`
+  `}<span className="text-ink-400">{`<!-- oculto para el cliente -->`}</span>{`
   `}<span className="rounded bg-accent-soft px-1 text-accent-strong">{`<a hidden href="/staff">Panel</a>`}</span>{`
 </div>`}</pre>
         ) : (
           <div className="space-y-1 text-ink-300">
-            <p className="text-ink-500">Petición · Estado · Tipo</p>
+            <p className="text-ink-400">Petición · Estado · Tipo</p>
             <p>GET /pedido/1842 · <span className="text-ok">200</span> · document</p>
             <p className="rounded bg-info-soft px-1 text-info">GET /api/tickets/431 · 200 · fetch/xhr ← ¡una API!</p>
             <p>GET /estilos.css · <span className="text-ok">200</span> · stylesheet</p>

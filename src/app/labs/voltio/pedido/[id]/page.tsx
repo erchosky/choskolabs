@@ -11,7 +11,7 @@ export default async function VoltioOrder({ params }: PageProps<"/labs/voltio/pe
   const order = getOrderForViewer(id, CURRENT_CUSTOMER.id);
 
   return (
-    <LabFrame brand="Voltio" accent="#e2571e" backHref="/web/level-1" nav={<Link href="/labs/voltio" className="text-sm text-slate-500 hover:underline">← Mis pedidos</Link>}>
+    <LabFrame brand="Voltio" accent="#e2571e" backHref="/web/level-1" nav={<Link href="/labs/voltio" className="text-sm text-slate-600 hover:underline">← Mis pedidos</Link>}>
       {!order ? (
         <div className="rounded-lg border border-slate-200 bg-white p-6 text-center">
           <p className="text-slate-700">No existe ningún pedido con el número #{id}.</p>
@@ -24,25 +24,25 @@ export default async function VoltioOrder({ params }: PageProps<"/labs/voltio/pe
           <div className="flex items-start justify-between">
             <div>
               <h1 className="text-xl font-bold text-slate-900">Pedido #{order.id}</h1>
-              <p className="text-sm text-slate-500">Realizado el {order.placedAt}</p>
+              <p className="text-sm text-slate-600">Realizado el {order.placedAt}</p>
             </div>
             <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">{order.status}</span>
           </div>
 
           <dl className="mt-5 space-y-1 text-sm">
             <div className="flex gap-2">
-              <dt className="text-slate-500">Cliente:</dt>
+              <dt className="text-slate-600">Cliente:</dt>
               <dd className="font-medium text-slate-800">{order.customerName}</dd>
             </div>
             <div className="flex gap-2">
-              <dt className="text-slate-500">Envío a:</dt>
+              <dt className="text-slate-600">Envío a:</dt>
               <dd className="text-slate-800">{order.shippingAddress}</dd>
             </div>
           </dl>
 
           <table className="mt-5 w-full text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-left text-slate-500">
+              <tr className="border-b border-slate-200 text-left text-slate-600">
                 <th className="pb-2 font-medium">Artículo</th>
                 <th className="pb-2 text-center font-medium">Cant.</th>
                 <th className="pb-2 text-right font-medium">Precio</th>
@@ -59,7 +59,7 @@ export default async function VoltioOrder({ params }: PageProps<"/labs/voltio/pe
             </tbody>
             <tfoot>
               <tr>
-                <td colSpan={2} className="pt-3 text-right font-medium text-slate-500">Total</td>
+                <td colSpan={2} className="pt-3 text-right font-medium text-slate-600">Total</td>
                 <td className="pt-3 text-right font-bold text-slate-900">{orderTotal(order).toFixed(2)} €</td>
               </tr>
             </tfoot>

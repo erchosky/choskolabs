@@ -142,7 +142,7 @@ export function LabExperience({ lab, nextLab }: { lab: PlayableLabDefinition; ne
       )}
 
       {hydrated && !completed && openedSteps.length > 0 && (
-        <p className="mt-6 text-center text-xs text-ink-500">
+        <p className="mt-6 text-center text-xs text-ink-400">
           Ayudas abiertas: {openedSteps.length}. Recuerda: usar pistas forma parte del aprendizaje, no es hacer
           trampas.
         </p>

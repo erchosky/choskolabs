@@ -12,10 +12,10 @@ export default function FaroHome() {
       brand="Faro Azul"
       accent={ACCENT}
       backHref="/web/checkpoint-1"
-      nav={<span className="text-sm text-slate-500">{GUEST.name}</span>}
+      nav={<span className="text-sm text-slate-600">{GUEST.name}</span>}
     >
       <h1 className="text-2xl font-bold text-slate-900">Mis reservas</h1>
-      <p className="mt-1 text-sm text-slate-500">Área de huéspedes · {GUEST.email}</p>
+      <p className="mt-1 text-sm text-slate-600">Área de huéspedes · {GUEST.email}</p>
 
       <ul className="mt-5 space-y-3">
         {bookings.map((b) => (
@@ -23,7 +23,7 @@ export default function FaroHome() {
             <div className="flex items-center justify-between">
               <div>
                 <p className="font-medium text-slate-900">{b.room}</p>
-                <p className="text-sm text-slate-500">
+                <p className="text-sm text-slate-600">
                   {b.checkIn} → {b.checkOut} · reserva {b.code}
                 </p>
               </div>

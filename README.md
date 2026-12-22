@@ -1,29 +1,50 @@
 # ChoskoLabs
 
+**Laboratorios de seguridad web que se juegan en el navegador y se entienden después.**
+
+![Portada de ChoskoLabs con el índice de retos](docs/capturas/inicio.webp)
+
+| Estado | Dónde funciona | Hecho con |
+| --- | --- | --- |
+| 👉🏼👈🏻 A medias | Navegador, sin instalar nada más | Next.js, TypeScript y Tailwind CSS |
+
 La idea de este proyecto es aprender ciberseguridad haciendo cosas, no viendo 40 vídeos seguidos y luego no saber por dónde empezar. He montado unos labs que puedes jugar directamente desde el navegador, sin tener que instalar Kali, Docker ni una máquina virtual.
 
-Vas investigando, buscando la flag y probando cosas en aplicaciones ficticias. Lo que más me interesa es lo que pasa después del reto: que te explique qué has hecho, por qué funcionó y cómo se podría arreglar. De momento está el primer bloque de retos web.
+Vas investigando, buscando la flag y probando cosas en aplicaciones ficticias. Lo que más me interesa es lo que pasa después del reto: que te explique qué has hecho, por qué funcionó y cómo se podría arreglar.
 
+[Así se ve](#así-se-ve) · [Qué puedes hacer](#qué-puedes-hacer) · [Por dónde empezaría](#por-dónde-empezaría) · [Cómo arrancarlo](#cómo-arrancarlo) · [Aviso](#aviso) · [Cómo está organizado](#cómo-está-organizado) · [Documentación](#documentación)
 
-Laboratorios de ciberseguridad que se juegan desde el navegador. Cada reto combina investigación, captura de una flag y explicación de lo ocurrido.
+## Así se ve
 
-La versión 0.1 incluye Web Wargame, un tutorial, cinco niveles y un reto de comprobación. El objetivo es comprender el fallo y su corrección después de resolverlo.
+**Mapa de niveles**
 
-[Cómo funciona](#cómo-funciona) · [Instalación y arranque](#instalación-y-arranque) · [Estructura rápida](#estructura-rápida) · [Documentación](#documentación) · [Aviso](#aviso)
+![Capítulos y niveles del Web Wargame](docs/capturas/mapa.webp)
 
----
+**Tutorial**
 
-## Por dónde empezaría
+![Minijuego sobre peticiones y respuestas](docs/capturas/tutorial.webp)
 
-Yo abriría primero el tutorial y, al cerrar un caso, leería la explicación de la corrección. La parte que más me interesa es poder señalar qué validación debería estar en el servidor y entender qué cambiaría para la persona que usa la aplicación.
+**Un laboratorio**
 
-## Cómo funciona
+![Voltio, una tienda ficticia donde investigar](docs/capturas/laboratorio.webp)
+
+**En el móvil**
+
+<img src="docs/capturas/movil.webp" alt="Mapa de niveles en un móvil" width="300">
+
+*Las tiendas, personas y pedidos de los laboratorios son inventados.*
+
+## Qué puedes hacer
 
 Se juega directamente en el navegador. Abres el laboratorio, investigas y pruebas; no tienes que instalar Kali, máquinas virtuales, Docker ni herramientas externas. Al terminar el reto, el **post-lab** te explica lo que acabas de hacer para que puedas reconocerlo en otro sitio.
 
 Ahora mismo es la **v0.1**: **Web Wargame**, un tutorial jugable, cinco niveles y un reto de comprobación. Esa es la parte que existe; el resto del recorrido se irá ampliando.
 
-## Instalación y arranque
+## Por dónde empezaría
+
+Yo abriría primero el tutorial y, al cerrar un caso, leería la explicación de la corrección. La parte que más me interesa es poder señalar qué validación debería estar en el servidor y entender qué cambiaría para la persona que usa la aplicación.
+
+## Cómo arrancarlo
 
 ```bash
 pnpm install
@@ -43,7 +64,12 @@ Abre http://localhost:3000.
 | `pnpm typecheck` | `next typegen` + `tsc --noEmit` (TypeScript strict). |
 | `pnpm test` | Tests con Vitest. |
 
-## Estructura rápida
+## Aviso
+
+Todos los laboratorios son **ficticios** y sus fallos, **educativos y controlados**. Practica
+técnicas de seguridad únicamente en sistemas que tengas permiso explícito para probar.
+
+## Cómo está organizado
 
 ```
 src/
@@ -78,8 +104,3 @@ Y según el área en la que trabajes:
 
 El orden de autoridad si algo se contradice: **código > docs > tests > decisiones > handoff >
 conversaciones**. `AGENTS.md` define el protocolo para agentes nuevos.
-
-## Aviso
-
-Todos los laboratorios son **ficticios** y sus fallos, **educativos y controlados**. Practica
-técnicas de seguridad únicamente en sistemas que tengas permiso explícito para probar.

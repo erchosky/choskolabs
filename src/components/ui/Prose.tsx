@@ -49,7 +49,7 @@ function BlockView({ block }: { block: Block }) {
     return block.ordered ? (
       <ol className="list-decimal space-y-1.5 pl-5 marker:text-ink-400">{items}</ol>
     ) : (
-      <ul className="list-disc space-y-1.5 pl-5 marker:text-ink-500">{items}</ul>
+      <ul className="list-disc space-y-1.5 pl-5 marker:text-ink-400">{items}</ul>
     );
   }
   if ("code" in block) {

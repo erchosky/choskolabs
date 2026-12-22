@@ -26,7 +26,7 @@ function LabRow({ lab, status }: { lab: LabDefinition; status: LabStatus }) {
             : status === "current"
               ? "bg-accent text-ink-950"
               : locked
-                ? "bg-ink-800 text-ink-500"
+                ? "bg-ink-800 text-ink-400"
                 : "bg-ink-700 text-ink-100"
         }`}
       >
@@ -34,17 +34,20 @@ function LabRow({ lab, status }: { lab: LabDefinition; status: LabStatus }) {
       </span>
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
-          <h4 className={`truncate font-medium ${locked ? "text-ink-400" : "text-ink-50"}`}>{lab.title}</h4>
+          <h4 className={`font-medium ${locked ? "text-ink-400" : "text-ink-50"}`}>{lab.title}</h4>
         </div>
-        <p className={`mt-0.5 truncate text-sm ${locked ? "text-ink-500" : "text-ink-300"}`}>{lab.subtitle}</p>
+        <p className={`mt-0.5 text-sm ${locked ? "text-ink-400" : "text-ink-300"}`}>{lab.subtitle}</p>
+        <p className="mt-1.5 text-xs text-ink-400 sm:hidden">
+          {locked ? "Bloqueado: completa el anterior" : `${DIFFICULTY_LABEL[lab.difficulty]}, ${lab.estimatedMinutes} min`}
+        </p>
       </div>
       <div className="hidden shrink-0 flex-col items-end gap-1.5 sm:flex">
         <StatusPill status={status} />
-        <span className="font-mono text-[11px] uppercase tracking-wider text-ink-500">
+        <span className="text-xs text-ink-400">
           {DIFFICULTY_LABEL[lab.difficulty]} · {lab.estimatedMinutes} min
         </span>
       </div>
-      {!locked && <span className="hidden text-ink-500 sm:block" aria-hidden="true">→</span>}
+      {!locked && <span className="hidden text-ink-400 sm:block" aria-hidden="true">→</span>}
     </div>
   );
 
@@ -57,7 +60,7 @@ function LabRow({ lab, status }: { lab: LabDefinition; status: LabStatus }) {
   }
   return (
     <li>
-      <Link href={`/web/${lab.slug}`} className="block focus-visible:outline-none">
+      <Link href={`/web/${lab.slug}`} className="block rounded-xl">
         {inner}
       </Link>
     </li>

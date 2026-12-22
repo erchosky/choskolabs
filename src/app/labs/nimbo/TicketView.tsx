@@ -34,7 +34,7 @@ export function TicketView({ ticketId }: { ticketId: number }) {
       .finally(() => setLoading(false));
   }, [ticketId]);
 
-  if (loading) return <p className="text-sm text-slate-500">Cargando tu ticket…</p>;
+  if (loading) return <p className="text-sm text-slate-600">Cargando tu ticket…</p>;
   if (error || !ticket) return <p className="text-sm text-red-600">No se pudo cargar el ticket.</p>;
 
   return (
@@ -44,14 +44,14 @@ export function TicketView({ ticketId }: { ticketId: number }) {
           <h1 className="font-semibold text-slate-900">{ticket.subject}</h1>
           <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">{ticket.status}</span>
         </div>
-        <p className="mt-1 text-xs text-slate-500">
+        <p className="mt-1 text-xs text-slate-600">
           Ticket #{ticket.id} · atendido por {ticket.assigned_agent}
         </p>
       </header>
       <ul className="divide-y divide-slate-100">
         {ticket.messages.map((m, i) => (
           <li key={i} className="p-4">
-            <div className="flex items-center gap-2 text-xs text-slate-500">
+            <div className="flex items-center gap-2 text-xs text-slate-600">
               <span className="font-medium text-slate-700">{m.from}</span>
               <span>· {new Date(m.at).toLocaleString("es-ES")}</span>
             </div>

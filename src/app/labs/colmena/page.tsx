@@ -12,11 +12,11 @@ export default function ColmenaHome() {
       brand="Colmena"
       accent={ACCENT}
       backHref="/web/level-5"
-      nav={<span className="text-sm text-slate-500">{MEMBER.name} · Miembro</span>}
+      nav={<span className="text-sm text-slate-600">{MEMBER.name} · Miembro</span>}
     >
       <RoleCookieInit />
       <h1 className="text-2xl font-bold text-slate-900">Reserva de salas</h1>
-      <p className="mt-1 text-sm text-slate-500">
+      <p className="mt-1 text-sm text-slate-600">
         {MEMBER.name} · {MEMBER.plan}
       </p>
 
@@ -24,8 +24,8 @@ export default function ColmenaHome() {
         {ROOMS.map((room) => (
           <li key={room.name} className="rounded-lg border border-slate-200 bg-white p-4">
             <p className="font-medium text-slate-900">{room.name}</p>
-            <p className="text-sm text-slate-500">{room.seats} plazas</p>
-            <p className="mt-2 text-xs text-slate-400">Libre: {room.free}</p>
+            <p className="text-sm text-slate-600">{room.seats} plazas</p>
+            <p className="mt-2 text-xs text-slate-600">Libre: {room.free}</p>
           </li>
         ))}
       </ul>

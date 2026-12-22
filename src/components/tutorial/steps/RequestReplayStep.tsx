@@ -46,7 +46,7 @@ export function RequestReplayStep({ onComplete, done }: { onComplete: () => void
         <p>
           <span className="text-accent">GET</span> /api/hola
         </p>
-        <p className={phase === "response" || done ? "text-ok" : "text-ink-600"}>
+        <p className={phase === "response" || done ? "text-ok" : "text-ink-400"}>
           → 200 OK · {"{"} &quot;mensaje&quot;: &quot;¡Hola! Soy el servidor.&quot; {"}"}
         </p>
       </div>

@@ -58,7 +58,7 @@ export function CheckoutForm({ productId, price }: { productId: string; price: n
         </div>
 
         <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4">
-          <span className="text-sm text-slate-500">Precio por entrada</span>
+          <span className="text-sm text-slate-600">Precio por entrada</span>
           <span className="font-semibold text-slate-900">{price.toFixed(2)} €</span>
         </div>
 
@@ -70,7 +70,7 @@ export function CheckoutForm({ productId, price }: { productId: string; price: n
         >
           {pending ? "Procesando…" : "Comprar entradas"}
         </button>
-        <p className="mt-2 text-center text-xs text-slate-400">
+        <p className="mt-2 text-center text-xs text-slate-600">
           Simulación: no se realiza ningún cobro real ni se piden datos bancarios.
         </p>
       </form>
@@ -82,19 +82,19 @@ export function CheckoutForm({ productId, price }: { productId: string; price: n
               <p className="text-sm font-medium text-green-700">✓ Compra registrada</p>
               <dl className="mt-3 space-y-1 text-sm text-slate-700">
                 <div className="flex justify-between">
-                  <dt className="text-slate-500">Referencia</dt>
+                  <dt className="text-slate-600">Referencia</dt>
                   <dd className="font-mono">{result.receipt.reference}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-slate-500">Entrada</dt>
+                  <dt className="text-slate-600">Entrada</dt>
                   <dd>{result.receipt.product}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-slate-500">Cantidad</dt>
+                  <dt className="text-slate-600">Cantidad</dt>
                   <dd>{result.receipt.quantity}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-slate-500">Precio cobrado/ud.</dt>
+                  <dt className="text-slate-600">Precio cobrado/ud.</dt>
                   <dd>{result.receipt.unitPriceCharged.toFixed(2)} €</dd>
                 </div>
                 <div className="flex justify-between border-t border-slate-100 pt-1 font-semibold text-slate-900">

@@ -11,12 +11,12 @@ export default function NimboSupport() {
       brand="Nimbo"
       accent={ACCENT}
       backHref="/web/level-4"
-      nav={<span className="text-sm text-slate-500">{CURRENT_USER.name}</span>}
+      nav={<span className="text-sm text-slate-600">{CURRENT_USER.name}</span>}
     >
-      <p className="text-sm text-slate-500">Centro de soporte</p>
+      <p className="text-sm text-slate-600">Centro de soporte</p>
       <h2 className="mb-4 text-lg font-semibold text-slate-900">Tu conversación</h2>
       <TicketView ticketId={CURRENT_TICKET_ID} />
-      <p className="mt-4 text-xs text-slate-400">¿No se resuelve? Nuestro equipo suele responder en menos de 24 h.</p>
+      <p className="mt-4 text-xs text-slate-600">¿No se resuelve? Nuestro equipo suele responder en menos de 24 h.</p>
     </LabFrame>
   );
 }

@@ -57,7 +57,7 @@ export function ProgressDashboard() {
               </span>
               <div className="min-w-0 flex-1">
                 <p className="truncate text-sm font-medium text-ink-100">{lab.title}</p>
-                <p className="text-xs text-ink-500">
+                <p className="text-xs text-ink-400">
                   {status === "completed"
                     ? level.completedAt
                       ? `Completado · ${new Date(level.completedAt).toLocaleDateString("es-ES")}`
@@ -107,7 +107,7 @@ export function ProgressDashboard() {
         )}
       </div>
 
-      <p className="text-center text-xs text-ink-500">
+      <p className="text-center text-xs text-ink-400">
         Tu progreso se guarda solo en este navegador. Las ayudas que usas son información personal, nunca una
         puntuación.
       </p>

@@ -11,7 +11,7 @@ export default async function FaroInvoice({ params }: PageProps<"/labs/faro/fact
   const invoice = getInvoiceByBookingCode(code, GUEST.id);
 
   return (
-    <LabFrame brand="Faro Azul" accent="#0d9488" backHref="/web/checkpoint-1" nav={<Link href="/labs/faro" className="text-sm text-slate-500 hover:underline">← Mis reservas</Link>}>
+    <LabFrame brand="Faro Azul" accent="#0d9488" backHref="/web/checkpoint-1" nav={<Link href="/labs/faro" className="text-sm text-slate-600 hover:underline">← Mis reservas</Link>}>
       {!invoice ? (
         <div className="rounded-lg border border-slate-200 bg-white p-6 text-center">
           <p className="text-slate-700">No se encontró ninguna factura para la reserva «{code}».</p>
@@ -24,7 +24,7 @@ export default async function FaroInvoice({ params }: PageProps<"/labs/faro/fact
           <div className="flex items-start justify-between">
             <div>
               <h1 className="text-xl font-bold text-slate-900">Factura {invoice.invoiceNumber}</h1>
-              <p className="text-sm text-slate-500">Reserva {invoice.bookingCode}</p>
+              <p className="text-sm text-slate-600">Reserva {invoice.bookingCode}</p>
             </div>
             <div className="text-right text-sm text-slate-600">
               <p>{invoice.billedTo}</p>
@@ -44,7 +44,7 @@ export default async function FaroInvoice({ params }: PageProps<"/labs/faro/fact
             </tbody>
             <tfoot>
               <tr>
-                <td className="pt-3 text-right font-medium text-slate-500">Total</td>
+                <td className="pt-3 text-right font-medium text-slate-600">Total</td>
                 <td className="pt-3 text-right font-bold text-slate-900">{invoice.total.toFixed(2)} €</td>
               </tr>
             </tfoot>

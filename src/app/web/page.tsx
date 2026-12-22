@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function WebWargamePage() {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-12">
+    <div className="mx-auto max-w-6xl px-4 py-12 *:max-w-4xl">
       <Badge tone="accent">Categoría</Badge>
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-ink-50 sm:text-4xl">Web Wargame</h1>
       <p className="mt-3 max-w-2xl leading-relaxed text-ink-300">

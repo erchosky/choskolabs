@@ -23,7 +23,7 @@ export function UrlStep({ onComplete, done }: { onComplete: () => void; done: bo
   return (
     <div>
       <div className="flex items-center gap-2 rounded-lg border border-ink-600 bg-ink-950 px-3 py-2 font-mono text-sm">
-        <span className="text-ink-500">tienda.test/producto/</span>
+        <span className="text-ink-400">tienda.test/producto/</span>
         <input
           aria-label="Número de producto en la URL"
           value={id}

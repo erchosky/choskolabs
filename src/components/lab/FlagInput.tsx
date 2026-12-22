@@ -86,7 +86,7 @@ export function FlagInput({
           value={value}
           onChange={(e) => setValue(e.target.value)}
           placeholder="flag{...}"
-          className="flex-1 rounded-lg border border-ink-600 bg-ink-950 px-3.5 py-2.5 font-mono text-sm text-ink-50 placeholder:text-ink-500 focus:border-accent focus:outline-none"
+          className="flex-1 rounded-lg border border-ink-600 bg-ink-950 px-3.5 py-2.5 font-mono text-sm text-ink-50 placeholder:text-ink-400 focus:border-accent focus:outline-none"
           aria-describedby={feedback ? "flag-feedback" : undefined}
         />
         <button type="submit" disabled={checking} className={buttonClass("primary")}>

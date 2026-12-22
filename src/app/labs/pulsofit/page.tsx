@@ -11,10 +11,10 @@ export default function PulsoFitHome() {
       brand="PulsoFit"
       accent={ACCENT}
       backHref="/web/level-2"
-      nav={<span className="text-sm text-slate-500">{CURRENT_MEMBER.name} · Socio</span>}
+      nav={<span className="text-sm text-slate-600">{CURRENT_MEMBER.name} · Socio</span>}
     >
       <h1 className="text-2xl font-bold text-slate-900">Hola, {CURRENT_MEMBER.name.split(" ")[0]} 👋</h1>
-      <p className="mt-1 text-sm text-slate-500">
+      <p className="mt-1 text-sm text-slate-600">
         {CURRENT_MEMBER.plan} · socio desde {CURRENT_MEMBER.memberSince}
       </p>
 
@@ -28,7 +28,7 @@ export default function PulsoFitHome() {
           <li key={i} className="flex items-center justify-between px-4 py-3">
             <div>
               <p className="font-medium text-slate-900">{c.name}</p>
-              <p className="text-sm text-slate-500">
+              <p className="text-sm text-slate-600">
                 {c.day} {c.time} · {c.room}
               </p>
             </div>

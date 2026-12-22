@@ -15,8 +15,8 @@ export default function TaquillaPage() {
             🎫
           </div>
           <h1 className="mt-4 text-xl font-bold text-slate-900">{product.name}</h1>
-          <p className="mt-1 text-sm text-slate-500">{product.venue}</p>
-          <p className="text-sm text-slate-500">{product.date}</p>
+          <p className="mt-1 text-sm text-slate-600">{product.venue}</p>
+          <p className="text-sm text-slate-600">{product.date}</p>
           <p className="mt-3 text-2xl font-bold text-slate-900">{product.price.toFixed(2)} €</p>
           <p className="mt-4 rounded-md bg-slate-50 p-3 text-xs text-slate-600">
             El importe final siempre lo calcula nuestro servidor. Es imposible pagar un precio distinto al real.
